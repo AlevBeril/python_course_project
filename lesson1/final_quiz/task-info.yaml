@@ -1,0 +1,12 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "print()"
+    is_correct: true
+  - text: "output()"
+    is_correct: false
+    feedback: "Yanlış! Python'da ekrana yazdırmak için print() kullanılır."
+  - text: "write()"
+    is_correct: false
+    feedback: "Hata! write() genellikle dosya işlemleri içindir."
+local_check: true

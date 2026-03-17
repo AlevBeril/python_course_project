@@ -1,0 +1,12 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "int"
+    is_correct: true
+  - text: "str"
+    is_correct: false
+    feedback: "Yanlış! str metinler içindir (örneğin: 'Merhaba')."
+  - text: "float"
+    is_correct: false
+    feedback: "Hata! float ondalıklı sayılar içindir (örneğin: 5.5)."
+local_check: true

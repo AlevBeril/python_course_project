@@ -1,0 +1,13 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "sayi_1"
+    is_correct: false
+    feedback: "Bu geçerli bir isimdir. Alt çizgi ve sayı kullanılabilir."
+  - text: "1_sayi"
+    is_correct: true
+    feedback: "Tebrikler! Python'da değişken isimleri rakamla başlayamaz."
+  - text: "isim"
+    is_correct: false
+    feedback: "Bu standart ve geçerli bir değişken ismidir."
+local_check: true
